@@ -12,3 +12,6 @@ export const MAIL_PORT = process.env.MAIL_PORT!;
 export const CLOUDINARY_CLOUD_NAME = process.env.CLOUDINARY_CLOUD_NAME!;
 export const CLOUDINARY_API_KEY = process.env.CLOUDINARY_API_KEY!;
 export const CLOUDINARY_API_SECRET = process.env.CLOUDINARY_API_SECRET!;
+export const REDIS_HOST = process.env.REDIS_HOST || 'localhost';
+export const REDIS_PORT = process.env.REDIS_PORT || '6379';
+export const REDIS_PASSWORD = process.env.REDIS_PASSWORD || '';

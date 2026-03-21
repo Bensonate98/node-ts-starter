@@ -1,6 +1,7 @@
 import express, { ErrorRequestHandler } from 'express';
 import cors from 'cors';
 import errorHandler from './middlewares/errorHandler';
+import bullMQBoardSetup from './utils/setup/bullmq-board';
 
 const app = express();
 
@@ -8,9 +9,12 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+// Setup Bull Board
+bullMQBoardSetup(app);
+
 // routes
 app.get('/', (req, res) => {
-  res.send('Welcome to TB Predictor');
+  res.send('Your app is running');
 });
 
 // error handler
